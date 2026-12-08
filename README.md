@@ -1,2 +1,1 @@
-# Momocord-Releases
-Momocord Windows 설치 파일과 자동 업데이트 배포 저장소
+Windows용 업데이트 파일입니다.
